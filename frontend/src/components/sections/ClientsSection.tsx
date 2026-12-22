@@ -28,18 +28,18 @@ const clients = [
 
 export function ClientsSection() {
   return (
-    <section className="py-16 bg-white border-y border-slate-100">
+    <section className="py-14 bg-white border-b border-line">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <p className="text-center text-xs font-bold uppercase tracking-widest text-slate-400 mb-10">
+        <p className="text-center text-sm font-medium text-slate-500 mb-8">
           Trusted by organisations across Nigeria and Canada
         </p>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
           {clients.map((c) => (
             <div
               key={c.name}
-              className="flex flex-col items-center justify-center p-6 rounded-xl border border-slate-100 hover:border-primary/30 hover:shadow-md transition-all group"
+              className="flex flex-col items-center justify-center p-6 rounded-xl border border-line hover:border-[#b9c8d8] transition-colors group"
             >
-              <div className="h-14 flex items-center justify-center mb-3 cursor-pointer"
+              <div className="h-14 flex items-center justify-center mb-3"
               style={{background: c.background||'inherit'}}
               >
                 <img

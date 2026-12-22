@@ -12,7 +12,7 @@ export const company = {
   socials: {
     twitter: 'https://twitter.com/ububa_tech',
     facebook: 'https://facebook.com/ububa.org',
-    linkedin: 'https://linkedin.com/company/ububa-technology',
+    linkedin: 'https://linkedin.com/company/ububa',
     instagram: 'https://instagram.com/ububa_tech',
   },
   stats: [
