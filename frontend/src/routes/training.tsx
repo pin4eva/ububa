@@ -104,19 +104,18 @@ function TrainingPage() {
   return (
     <RootLayout>
       {/* Hero */}
-      <section className="bg-primary pt-32 pb-20 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-5" style={{ backgroundImage: 'radial-gradient(circle at 50% 50%, white 1px, transparent 1px)', backgroundSize: '40px 40px' }} />
+      <section className="bg-mist border-b border-line pt-32 pb-20 relative overflow-hidden">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative">
-          <span className="section-eyebrow text-white/60">Training Programs</span>
-          <h1 className="text-4xl sm:text-5xl font-black text-white mt-2 mb-6 leading-tight">
+          <span className="section-eyebrow">Training Programs</span>
+          <h1 className="text-4xl sm:text-5xl font-semibold text-ink mt-2 mb-6 leading-tight">
             Grow the Next Generation.<br />Upskill Your Team.
           </h1>
-          <p className="text-xl text-white/80 leading-relaxed max-w-2xl mx-auto">
+          <p className="text-xl text-[#4b5c70] leading-relaxed max-w-2xl mx-auto">
             Cohort bootcamps for career changers and recent grads. Corporate workshops for teams that need to ship better software.
           </p>
           <div className="flex flex-wrap justify-center gap-4 mt-8">
             <a href="#bootcamp" className="btn-accent">Individual Bootcamps</a>
-            <a href="#corporate" className="btn-outline-white">Corporate Training</a>
+            <a href="#corporate" className="btn-outline bg-white">Corporate Training</a>
           </div>
         </div>
       </section>

@@ -72,14 +72,13 @@ function AboutPage() {
   return (
     <RootLayout>
       {/* Hero */}
-      <section className="bg-primary pt-32 pb-20 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-5" style={{ backgroundImage: 'radial-gradient(circle at 30% 50%, white 1px, transparent 1px)', backgroundSize: '40px 40px' }} />
+      <section className="bg-mist border-b border-line pt-32 pb-20 relative overflow-hidden">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative">
-          <span className="section-eyebrow text-white/60">Our Story</span>
-          <h1 className="text-4xl sm:text-5xl font-black text-white mt-2 mb-6 leading-tight">
+          <span className="section-eyebrow">Our Story</span>
+          <h1 className="text-4xl sm:text-5xl font-semibold text-ink mt-2 mb-6 leading-tight">
             Africa's Enterprise<br />Software Partner
           </h1>
-          <p className="text-xl text-white/80 leading-relaxed max-w-2xl mx-auto">
+          <p className="text-xl text-[#4b5c70] leading-relaxed max-w-2xl mx-auto">
             {company.shortDescription}
           </p>
         </div>

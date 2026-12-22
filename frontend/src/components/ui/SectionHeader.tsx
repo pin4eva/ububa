@@ -11,9 +11,8 @@ export function SectionHeader({ eyebrow, title, subtitle, centered = false, ligh
 
   return (
     <div className={`flex flex-col ${align} mb-12`}>
-      {eyebrow && <span className="section-eyebrow">{eyebrow}</span>}
-      <h2 className={light ? 'section-title-white' : 'section-title'}>{title}</h2>
-      <div className={centered ? 'divider-center' : 'divider'} />
+      {eyebrow && <span className={`section-eyebrow ${light ? '!text-accent' : ''}`}>{eyebrow}</span>}
+      <h2 className={`${light ? 'section-title-white' : 'section-title'} ${centered ? 'max-w-3xl' : ''}`}>{title}</h2>
       {subtitle && (
         <p className={`${light ? 'section-subtitle-white' : 'section-subtitle'} ${centered ? 'text-center' : ''}`}>
           {subtitle}

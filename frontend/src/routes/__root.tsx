@@ -104,7 +104,7 @@ export const Route = createRootRoute({
         content:
           'software development company Nigeria, web development Nigeria, mobile app development Nigeria, software company Port Harcourt, enterprise software Nigeria, tech company Nigeria',
       },
-      { name: 'theme-color', content: '#1e3a8a' },
+      { name: 'theme-color', content: '#071019' },
       { name: 'robots', content: 'index, follow' },
       { name: 'author', content: 'Ububa Technology Limited' },
       { property: 'og:type', content: 'website' },
@@ -122,9 +122,10 @@ export const Route = createRootRoute({
       { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossOrigin: 'anonymous' },
       {
         rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap',
+        href: 'https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap',
       },
-      { rel: 'icon', href: '/favicon.ico' },
+      { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
+      { rel: 'icon', href: '/favicon.ico', sizes: 'any' },
       { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/favicon-32x32.png' },
       { rel: 'icon', type: 'image/png', sizes: '16x16', href: '/favicon-16x16.png' },
       { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },

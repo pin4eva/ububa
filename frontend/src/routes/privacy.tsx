@@ -15,10 +15,10 @@ export const Route = createFileRoute('/privacy')({
 function PrivacyPage() {
   return (
     <RootLayout>
-      <section className="bg-primary pt-32 pb-16">
+      <section className="bg-mist border-b border-line pt-32 pb-16">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-4xl font-black text-white">Privacy Policy</h1>
-          <p className="text-white/70 mt-2 text-sm">Last updated: June 2025</p>
+          <h1 className="text-4xl font-semibold text-ink">Privacy Policy</h1>
+          <p className="text-[#4b5c70] mt-2 text-sm">Last updated: June 2025</p>
         </div>
       </section>
 

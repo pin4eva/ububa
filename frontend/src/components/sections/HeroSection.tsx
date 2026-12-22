@@ -1,86 +1,62 @@
-import { ArrowRight } from 'lucide-react';
-
-const stats = [
-  { value: '10+', label: 'Years Experience' },
-  { value: '150+', label: 'Projects Delivered' },
-  { value: '500+', label: 'Happy Clients' },
-  { value: 'NG · CA', label: 'Countries Served' },
-]
+import { ArrowRight } from 'lucide-react'
+import { LogoMark, brand } from '../ui/Logo'
 
 export function HeroSection() {
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden bg-primary">
-      {/* Background */}
-      <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute -top-40 -right-40 w-150 h-150 rounded-full bg-primary-light opacity-25 blur-3xl" />
-        <div className="absolute bottom-0 -left-20 w-96 h-96 rounded-full bg-teal opacity-20 blur-3xl" />
-        <div
-          className="absolute inset-0 opacity-[0.04]"
-          style={{
-            backgroundImage:
-              'linear-gradient(rgba(255,255,255,0.6) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.6) 1px, transparent 1px)',
-            backgroundSize: '60px 60px',
-          }}
-        />
-      </div>
+    <section className="relative overflow-hidden bg-mist">
+      {/* Oversized mark, very faint, bleeding off the left edge */}
+      <LogoMark
+        color={brand.blue}
+        className="pointer-events-none absolute -left-24 top-24 h-136 w-auto opacity-[0.035]"
+      />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-20 w-full">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-
-          {/* Left — copy */}
-          <div>
-            {/* Eyebrow */}
-            <div className="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-1.5 mb-8">
-              <span className="w-2 h-2 rounded-full bg-teal-light animate-pulse shrink-0" />
-              <span className="text-white/90 text-sm font-medium">10+ Years · Nigeria & Canada</span>
-            </div>
-
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-[1.1] mb-5">
-              Enterprise Software.<br />
-              <span className="text-accent">Global Impact.</span>
-            </h1>
-
-            <p className="text-lg text-white/75 leading-relaxed mb-10 max-w-lg">
-              We build mission-critical software for universities, enterprises, and growing businesses — and train the engineers who build them.
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 md:pt-36 pb-16 md:pb-24">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          {/* Copy */}
+          <div className="lg:col-span-6">
+            <p className="text-[0.9375rem] font-medium text-primary mb-6">
+              Software development and training, Port Harcourt
             </p>
 
-            <div className="flex flex-wrap gap-4">
+            <h1 className="text-[2.5rem] leading-[1.08] sm:text-5xl lg:text-[3.75rem] font-semibold text-ink mb-6">
+              We build the software institutions run on.
+            </h1>
+
+            <p className="text-lg leading-relaxed text-[#4b5c70] mb-9 max-w-136">
+              Ububa designs and ships web, mobile and enterprise systems for universities, certification bodies and
+              growing businesses in Nigeria and Canada. We also train the engineers who build them.
+            </p>
+
+            <div className="flex flex-wrap gap-3">
               <a href="/portfolio" className="btn-accent">
-                See Our Work <ArrowRight size={17} />
+                See our work <ArrowRight size={17} aria-hidden />
               </a>
-              <a href="/contact" className="btn-outline-white">
-                Get a Free Quote
+              <a href="/contact" className="btn-outline bg-white">
+                Get a free quote
               </a>
             </div>
 
-            {/* Stats */}
-            <div className="mt-14 grid grid-cols-4 gap-4">
-              {stats.map((s) => (
-                <div key={s.label} className="border-l border-white/20 pl-3">
-                  <p className="text-2xl font-black text-white leading-none">{s.value}</p>
-                  <p className="text-white/50 text-xs mt-1 leading-tight">{s.label}</p>
-                </div>
-              ))}
+            <p className="mt-12 text-sm text-[#4b5c70] max-w-md border-l-2 border-accent pl-4">
+              Since 2014, 150+ projects shipped for clients including the University of Port Harcourt and Touchstone
+              Institute, Toronto.
+            </p>
+          </div>
+
+          {/* Photo cut with the logo's slash, mark tile anchored at the corner */}
+          <div className="lg:col-span-6 relative">
+            <div className="hero-photo hero-photo-anim relative aspect-4/3 bg-line">
+              <img
+                src="/images/home-hero.jpg"
+                alt="A developer's desk with code open on a laptop"
+                className="absolute inset-0 w-full h-full object-cover"
+                fetchPriority="high"
+              />
+            </div>
+            <div className="hero-mark-anim absolute -bottom-6 -left-3 sm:-left-6 w-20 h-20 sm:w-24 sm:h-24 rounded-xl bg-white border border-line flex items-center justify-center">
+              <LogoMark className="h-10 sm:h-12 w-auto" />
             </div>
           </div>
-
-          {/* Right — device image */}
-          <div className="hidden lg:flex items-center justify-center">
-            <img
-              src="/images/hero-image.png"
-              alt="Software running on desktop"
-              className="w-full max-w-lg object-contain drop-shadow-2xl"
-            />
-          </div>
-
         </div>
-      </div>
-
-      {/* Wave divider */}
-      <div className="absolute bottom-0 left-0 right-0">
-        <svg viewBox="0 0 1440 60" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" className="w-full h-12">
-          <path d="M0 60L1440 60L1440 20C1200 60 960 0 720 20C480 40 240 0 0 20L0 60Z" fill="white" />
-        </svg>
       </div>
     </section>
   )
