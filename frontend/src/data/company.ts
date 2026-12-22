@@ -8,6 +8,9 @@ export const company = {
   address: 'Victoria Plaza, off East/West Road, Rumuodara, Port Harcourt, Rivers State, Nigeria',
   email: 'mail@ububa.org',
   phone: '+234 809 977 7733',
+  /** WhatsApp on the same number, in international format without + */
+  whatsappNumber: '2348099777733',
+  whatsapp: `https://wa.me/2348099777733?text=${encodeURIComponent("Hello Ububa, I'd like to talk about a project.")}`,
   website: 'https://ububa.org',
   socials: {
     twitter: 'https://twitter.com/ububa_tech',

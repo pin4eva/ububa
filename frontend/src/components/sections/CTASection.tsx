@@ -21,7 +21,7 @@ export function CTASection() {
               <a href="/contact" className="btn-accent">
                 Start a project <ArrowRight size={17} />
               </a>
-              <a href={`tel:${company.phone}`} className="btn-outline-white">
+              <a href={`tel:+${company.whatsappNumber}`} className="btn-outline-white">
                 <Phone size={16} /> {company.phone}
               </a>
             </div>

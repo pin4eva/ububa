@@ -62,7 +62,7 @@ function ContactPage() {
           </p>
           <div className="flex flex-wrap justify-center gap-6 mt-10">
             <a href={`mailto:${company.email}`} className="btn-accent">{company.email}</a>
-            <a href={`tel:${company.phone}`} className="btn-outline bg-white">{company.phone}</a>
+            <a href={company.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-outline bg-white">WhatsApp {company.phone}</a>
           </div>
         </div>
       </section>

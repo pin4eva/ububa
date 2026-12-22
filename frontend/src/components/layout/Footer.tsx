@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, Twitter, Facebook, Linkedin, Instagram } from 'lucide-react'
+import { Mail, Phone, MapPin, MessageCircle, Twitter, Facebook, Linkedin, Instagram } from 'lucide-react'
 import { company } from '../../data/company'
 import { Logo } from '../ui/Logo'
 
@@ -89,8 +89,14 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone size={15} className="text-accent shrink-0" />
-                <a href={`tel:${company.phone}`} className="text-sm text-slate-400 hover:text-white transition-colors">
+                <a href={`tel:+${company.whatsappNumber}`} className="text-sm text-slate-400 hover:text-white transition-colors">
                   {company.phone}
+                </a>
+              </li>
+              <li className="flex items-center gap-2.5">
+                <MessageCircle size={15} className="text-accent shrink-0" />
+                <a href={company.whatsapp} target="_blank" rel="noopener noreferrer" className="text-sm text-slate-400 hover:text-white transition-colors">
+                  WhatsApp us
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
